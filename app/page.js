@@ -105,7 +105,7 @@ export default function Home() {
     setMissingSkills([]);
 
     try {
-      const res = await fetch("https://careeradvisercleanbackend-production.up.railway.app/predict", {
+      const res = await fetch("https://careeradvisercleanbackend.onrender.com/predict", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ user_input: InputValue }),
